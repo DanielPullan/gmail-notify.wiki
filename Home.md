@@ -1,6 +1,5 @@
 # Gmail-Notify Wiki
 
-## What is Gmail-Notify?
 Gmail-Notify is a Python based Gmail Notification script. I made the project to have something to practice Python on.
 
 ## What will Gmail-Notify support? (In order of what is working or being worked on)
